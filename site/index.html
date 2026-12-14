@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b2c">
+    <meta name="description" content="A daily Advent calendar of notable vulnerabilities and practical security lessons.">
+    <title>CVE Advent Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <script src="snow.js" defer></script>
+  </head>
+  <body>
+    <canvas id="snow" class="snow" aria-hidden="true" hidden></canvas>
+    <main>
+      <header class="site-header">
+        <button id="snow-toggle" class="snow-toggle" type="button" aria-pressed="false">Snow: off</button>
+        <p class="eyebrow">A security awareness calendar</p>
+        <h1>24 days. 72 vulnerabilities. 24 lessons.</h1>
+        <p class="intro">Each door opens three vulnerabilities: two recent, high-impact flaws known to be exploited, plus a landmark from the archives. Pick any one to see why it matters and what to do about it.</p>
+      </header>
+
+      <section class="calendar" aria-labelledby="calendar-heading">
+        <div class="section-heading">
+          <h2 id="calendar-heading">The calendar</h2>
+          <p id="calendar-year"></p>
+        </div>
+        <div id="doors" class="doors" aria-label="Advent calendar doors"></div>
+        <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="day" class="day" aria-labelledby="day-heading" hidden>
+        <p id="day-featured" class="eyebrow"></p>
+        <h2 id="day-heading"></h2>
+        <ul id="cve-list" class="cve-list" aria-label="CVEs featured on this day"></ul>
+
+        <article id="entry" class="entry" aria-live="polite" aria-labelledby="entry-title">
+          <div class="entry-title-row">
+            <h3 id="entry-title"></h3>
+            <span id="entry-category" class="badge"></span>
+          </div>
+          <p id="entry-cve" class="cve-id"></p>
+          <p id="entry-product"></p>
+          <p id="entry-summary"></p>
+          <h4 class="entry-subheading">Why it made the calendar</h4>
+          <ul id="entry-reasons" class="reasons"></ul>
+          <p id="entry-context" class="context"></p>
+          <p id="entry-lesson" class="lesson"></p>
+          <dl id="entry-metrics" class="metrics"></dl>
+          <ul id="entry-sources" class="sources" aria-label="Sources"></ul>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Data: CISA Known Exploited Vulnerabilities, NVD, and FIRST EPSS. <span id="updated"></span></p>
+      <p>Educational use only; this is not a vulnerability management feed.</p>
+    </footer>
+  </body>
+</html>

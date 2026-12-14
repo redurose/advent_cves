@@ -1,0 +1,170 @@
+[
+  {
+    "cve_id": "CVE-2014-0160",
+    "title": "Heartbleed",
+    "affected_product": "OpenSSL",
+    "summary": "A flaw in OpenSSL's TLS heartbeat handling could expose data from process memory, including private keys.",
+    "lesson": "Upgrade affected OpenSSL installations and replace credentials or keys that may have been exposed."
+  },
+  {
+    "cve_id": "CVE-2017-0144",
+    "title": "EternalBlue",
+    "affected_product": "Microsoft Windows SMBv1",
+    "summary": "A remote code execution flaw in the Windows SMBv1 server could be triggered by specially crafted network packets.",
+    "lesson": "Install Microsoft's security update and disable SMBv1 where it is not required."
+  },
+  {
+    "cve_id": "CVE-2017-5638",
+    "title": "Apache Struts file-upload flaw",
+    "affected_product": "Apache Struts",
+    "summary": "Improper exception handling in the Jakarta Multipart parser could allow remote command execution through crafted request headers.",
+    "lesson": "Upgrade Struts to a fixed release and review exposed applications and logs for signs of compromise."
+  },
+  {
+    "cve_id": "CVE-2019-0708",
+    "title": "BlueKeep",
+    "affected_product": "Microsoft Remote Desktop Services",
+    "summary": "A remote code execution vulnerability in Remote Desktop Services could be triggered by an unauthenticated attacker.",
+    "lesson": "Apply Microsoft's security update and restrict Remote Desktop access to trusted networks."
+  },
+  {
+    "cve_id": "CVE-2021-26855",
+    "title": "ProxyLogon",
+    "affected_product": "Microsoft Exchange Server",
+    "summary": "A server-side request forgery vulnerability in Microsoft Exchange Server could enable an attacker to authenticate as the server.",
+    "lesson": "Install the applicable Exchange security updates and investigate internet-exposed servers for compromise."
+  },
+  {
+    "cve_id": "CVE-2021-34527",
+    "title": "PrintNightmare",
+    "affected_product": "Windows Print Spooler",
+    "summary": "Improper privileged file operations by the Windows Print Spooler could allow an attacker to execute code with system privileges.",
+    "lesson": "Install Microsoft's security updates and disable the Print Spooler on systems that do not need it."
+  },
+  {
+    "cve_id": "CVE-2021-44228",
+    "title": "Log4Shell",
+    "affected_product": "Apache Log4j",
+    "summary": "Certain Apache Log4j versions could load attacker-controlled code through JNDI lookups in logged data.",
+    "lesson": "Find affected Log4j components, upgrade to a fixed version, and check for vulnerable copies bundled in applications."
+  },
+  {
+    "cve_id": "CVE-2022-30190",
+    "title": "Follina",
+    "affected_product": "Microsoft Windows Support Diagnostic Tool",
+    "summary": "A flaw in the MSDT URL protocol could let a document launch diagnostic tooling and execute code in the calling application's context.",
+    "lesson": "Apply Microsoft's security update and follow its guidance for restricting the MSDT URL protocol."
+  },
+  {
+    "cve_id": "CVE-2023-23397",
+    "title": "Outlook privilege escalation",
+    "affected_product": "Microsoft Outlook",
+    "summary": "A vulnerability in Microsoft Outlook could allow an attacker to access a victim's Net-NTLMv2 hash.",
+    "lesson": "Install Microsoft's Outlook security update and review whether vulnerable clients accessed untrusted messages."
+  },
+  {
+    "cve_id": "CVE-2023-34362",
+    "title": "MOVEit Transfer SQL injection",
+    "affected_product": "Progress MOVEit Transfer",
+    "summary": "A SQL injection flaw in MOVEit Transfer could allow an unauthenticated attacker to access its database.",
+    "lesson": "Patch MOVEit Transfer, then follow the vendor's incident-response guidance for systems that were exposed."
+  },
+  {
+    "cve_id": "CVE-2024-3400",
+    "title": "PAN-OS GlobalProtect command injection",
+    "affected_product": "Palo Alto Networks PAN-OS",
+    "summary": "Under specific configurations, a command injection flaw in the GlobalProtect feature could allow unauthenticated code execution.",
+    "lesson": "Apply the vendor's update or mitigation for the affected PAN-OS configuration and check its guidance for indicators of compromise."
+  },
+  {
+    "cve_id": "CVE-2024-3094",
+    "title": "XZ Utils supply-chain compromise",
+    "affected_product": "XZ Utils",
+    "summary": "Malicious code in certain XZ Utils release tarballs modified the liblzma build process and could affect software linked to the library.",
+    "lesson": "Check systems and build pipelines for affected XZ versions, revert to trusted packages, and follow your distribution's incident guidance."
+  },
+  {
+    "cve_id": "CVE-2014-6271",
+    "title": "Shellshock",
+    "affected_product": "GNU Bash",
+    "summary": "GNU Bash processed trailing code after function definitions in environment variables, which could let attackers run commands through services that pass request data to Bash.",
+    "lesson": "Update Bash everywhere and retire legacy CGI scripts that hand untrusted input to a shell."
+  },
+  {
+    "cve_id": "CVE-2014-3566",
+    "title": "POODLE",
+    "affected_product": "SSL 3.0",
+    "summary": "A padding-oracle weakness in SSL 3.0 could let a network attacker recover plaintext such as session cookies.",
+    "lesson": "Disable SSL 3.0 and legacy protocol fallbacks; support only current TLS versions."
+  },
+  {
+    "cve_id": "CVE-2016-5195",
+    "title": "Dirty COW",
+    "affected_product": "Linux kernel",
+    "summary": "A race condition in the Linux kernel's copy-on-write handling let a local user gain write access to read-only memory mappings and escalate privileges.",
+    "lesson": "Keep kernels patched and plan reboots or live patching so local privilege-escalation fixes actually take effect."
+  },
+  {
+    "cve_id": "CVE-2017-11882",
+    "title": "Office Equation Editor memory corruption",
+    "affected_product": "Microsoft Office",
+    "summary": "A memory-corruption flaw in the legacy Equation Editor component allowed code execution when a user opened a crafted document.",
+    "lesson": "Apply the Office security update and remove legacy components your organisation no longer needs."
+  },
+  {
+    "cve_id": "CVE-2019-19781",
+    "title": "Citrix ADC and Gateway path traversal",
+    "affected_product": "Citrix ADC and Gateway",
+    "summary": "A directory traversal flaw in Citrix ADC and Gateway could allow unauthenticated remote code execution on the appliance.",
+    "lesson": "Patch internet-facing gateways promptly and review them for compromise, since appliances are frequently targeted."
+  },
+  {
+    "cve_id": "CVE-2020-1472",
+    "title": "Zerologon",
+    "affected_product": "Microsoft Windows Netlogon",
+    "summary": "A cryptographic flaw in the Netlogon Remote Protocol could let an attacker with network access to a domain controller impersonate it and take over a domain.",
+    "lesson": "Install the Netlogon updates and enforce secure RPC for all domain-joined devices."
+  },
+  {
+    "cve_id": "CVE-2021-4034",
+    "title": "PwnKit",
+    "affected_product": "Polkit pkexec",
+    "summary": "A memory-handling flaw in polkit's pkexec allowed an unprivileged local user to gain root privileges on many Linux systems.",
+    "lesson": "Update polkit, and remove unneeded setuid binaries to reduce local privilege-escalation paths."
+  },
+  {
+    "cve_id": "CVE-2022-0847",
+    "title": "Dirty Pipe",
+    "affected_product": "Linux kernel",
+    "summary": "A flaw in the Linux kernel's pipe handling let unprivileged users overwrite data in read-only files, enabling privilege escalation.",
+    "lesson": "Update affected kernels and inventory container hosts, since containers share the host kernel."
+  },
+  {
+    "cve_id": "CVE-2022-22965",
+    "title": "Spring4Shell",
+    "affected_product": "Spring Framework",
+    "summary": "Data binding in Spring MVC and WebFlux applications on JDK 9 and later could be abused to achieve remote code execution under certain deployment conditions.",
+    "lesson": "Upgrade to a fixed Spring release and confirm which of your applications actually bundle the framework."
+  },
+  {
+    "cve_id": "CVE-2023-4966",
+    "title": "Citrix Bleed",
+    "affected_product": "Citrix NetScaler ADC and Gateway",
+    "summary": "Sensitive information disclosure in NetScaler ADC and Gateway could leak session tokens, allowing attackers to hijack authenticated sessions.",
+    "lesson": "Patch, then terminate existing sessions, because stolen session tokens can remain valid after an update."
+  },
+  {
+    "cve_id": "CVE-2023-44487",
+    "title": "HTTP/2 Rapid Reset",
+    "affected_product": "HTTP/2 protocol implementations",
+    "summary": "Rapidly opening and cancelling HTTP/2 streams could exhaust server resources and enabled record-setting denial-of-service attacks.",
+    "lesson": "Update HTTP/2 servers and proxies, and apply rate limits to stream resets at the edge."
+  },
+  {
+    "cve_id": "CVE-2024-6387",
+    "title": "regreSSHion",
+    "affected_product": "OpenSSH server",
+    "summary": "A signal-handler race condition in OpenSSH's sshd could allow unauthenticated remote code execution on some glibc-based Linux systems.",
+    "lesson": "Upgrade OpenSSH and limit SSH exposure to trusted networks."
+  }
+]
