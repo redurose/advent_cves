@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-15T10:54:42Z",
+  "generated_at": "2026-12-16T04:01:28Z",
   "days": [
     {
       "day": 1,
@@ -1503,6 +1503,110 @@
             "EPSS exploitation likelihood in the top 1% of CVEs",
             "High severity (CVSS 7.0)",
             "Widely referenced (254 references)",
+            "Widely deployed product"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-97229",
+          "category": "recent",
+          "title": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
+          "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "GitLab Community Edition and Enterprise Edition",
+          "published_date": "2026-10-13",
+          "cvss_score": 10.0,
+          "cvss_version": "3.1",
+          "epss_score": 0.76447,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-10-29",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
+            "https://www.cve.org/CVERecord?id=CVE-2026-97229",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 7,
+          "epss_percentile": 0.99551,
+          "ransomware_use": null,
+          "impact_score": 9.18,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 10.0)",
+            "Exploitable without authentication",
+            "Enables remote code execution"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-21589",
+          "category": "recent",
+          "title": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
+          "summary": "This is a vulnerability in Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center. Crowd Data Center, Crucible and Fisheye. This Arbitrary File Access vulnerability allows an unauthenticated attacker to access specific files within the web application root directory in affected versions. Exploitation requires prior knowledge of the target file's exact name and path; this vulnerability does not allow attackers to enumerate or list directory contents. In some configurations, there may be some sensitive files that make this highly severe. This vulnerability allows an unauthenticated remote attacker to access specific files within the web application root directory in affected versions. The vulnerability must be addressed for affected versions of: -- Bitbucket Data Center, introduced in version >= 4.6.0, fix versions: 9.4.26, 10.2.8, 10.5.1 -- Confluence Data Center, introduced in version >= 5.10.0, fix versions 9.2.26, 10.2.19 -- Crowd Data Center, introduced in version >= 2.11.0, fix versions 6.3.7, 7.0.3, 7.1.7, 7.2.4 -- Jira Software Data Center, introduced in version >= 7.1.0, fix versions 9.12.40, 10.3.26, 11.3.12 -- Jira Service Management Data Center, introduced in version >= 3.1.0, fix versions 5.12.40, 10.3.26, 11.3.12 -- Bamboo Data Center >= 7.0.1, fix versions 10.2.24, 12.1.12 -- Crucible, fix versions 4.9.15 -- Fisheye, fix version 4.9.15 -- Exploitation requires prior knowledge of the target file's exact name and path. The vulnerability does not include the capability to enumerate or list directory contents.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Atlassian Multiple Products",
+          "published_date": "2026-10-05",
+          "cvss_score": 9.3,
+          "cvss_version": "4.0",
+          "epss_score": 0.90952,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-10-15",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-21589",
+            "https://www.cve.org/CVERecord?id=CVE-2026-21589",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 10,
+          "epss_percentile": 0.99809,
+          "ransomware_use": null,
+          "impact_score": 8.99,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.3)",
+            "Exploitable without authentication",
+            "Widely referenced (10 references)",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2017-11882",
+          "title": "Office Equation Editor memory corruption",
+          "affected_product": "Microsoft Office",
+          "summary": "Microsoft Office 2007 Service Pack 3, Microsoft Office 2010 Service Pack 2, Microsoft Office 2013 Service Pack 1, and Microsoft Office 2016 allow an attacker to run arbitrary code in the context of the current user by failing to properly handle objects in memory, aka \"Microsoft Office Memory Corruption Vulnerability\". This CVE ID is unique from CVE-2017-11884.",
+          "lesson": "Apply the Office security update and remove legacy components your organisation no longer needs.",
+          "category": "historical",
+          "published_date": "2017-11-15",
+          "cvss_score": 7.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.99945,
+          "in_cisa_kev": true,
+          "kev_date_added": "2021-11-03",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2017-11882",
+            "https://www.cve.org/CVERecord?id=CVE-2017-11882"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": true,
+          "references_count": 29,
+          "epss_percentile": 0.99973,
+          "impact_score": 12.0,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "Known exploited (CISA KEV)",
+            "Used in known ransomware campaigns",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "High severity (CVSS 7.8)",
+            "Enables remote code execution",
+            "Widely referenced (29 references)",
             "Widely deployed product"
           ]
         }
