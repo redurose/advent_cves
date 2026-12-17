@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-16T04:01:28Z",
+  "generated_at": "2026-12-17T09:48:57Z",
   "days": [
     {
       "day": 1,
@@ -1607,6 +1607,108 @@
             "High severity (CVSS 7.8)",
             "Enables remote code execution",
             "Widely referenced (29 references)",
+            "Widely deployed product"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-123903",
+          "category": "recent",
+          "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+          "summary": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Broadcom VMware vCenter Server",
+          "published_date": "2026-11-26",
+          "cvss_score": 9.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.8524,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-15",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+            "https://www.cve.org/CVERecord?id=CVE-2026-123903",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 3,
+          "epss_percentile": 0.9972,
+          "ransomware_use": null,
+          "impact_score": 8.79,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.8)",
+            "Bypasses authentication",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-142119",
+          "category": "recent",
+          "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+          "summary": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "ONLYOFFICE Workspace",
+          "published_date": "2026-12-07",
+          "cvss_score": 9.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.26456,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-15",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+            "https://www.cve.org/CVERecord?id=CVE-2026-142119",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 3,
+          "epss_percentile": 0.9809,
+          "ransomware_use": null,
+          "impact_score": 8.72,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 2% of CVEs",
+            "Critical severity (CVSS 9.8)",
+            "Exploitable without authentication",
+            "Enables remote code execution"
+          ]
+        },
+        {
+          "cve_id": "CVE-2019-19781",
+          "title": "Citrix ADC and Gateway path traversal",
+          "affected_product": "Citrix ADC and Gateway",
+          "summary": "An issue was discovered in Citrix Application Delivery Controller (ADC) and Gateway 10.5, 11.1, 12.0, 12.1, and 13.0. They allow Directory Traversal.",
+          "lesson": "Patch internet-facing gateways promptly and review them for compromise, since appliances are frequently targeted.",
+          "category": "historical",
+          "published_date": "2019-12-27",
+          "cvss_score": 9.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.99999,
+          "in_cisa_kev": true,
+          "kev_date_added": "2021-11-03",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2019-19781",
+            "https://www.cve.org/CVERecord?id=CVE-2019-19781"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": true,
+          "references_count": 21,
+          "epss_percentile": 0.99997,
+          "impact_score": 11.5,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "Known exploited (CISA KEV)",
+            "Used in known ransomware campaigns",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.8)",
+            "Widely referenced (21 references)",
             "Widely deployed product"
           ]
         }
