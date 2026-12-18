@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-17T09:48:57Z",
+  "generated_at": "2026-12-18T15:31:47Z",
   "days": [
     {
       "day": 1,
@@ -1709,6 +1709,109 @@
             "EPSS exploitation likelihood in the top 1% of CVEs",
             "Critical severity (CVSS 9.8)",
             "Widely referenced (21 references)",
+            "Widely deployed product"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-131524",
+          "category": "recent",
+          "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+          "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+          "published_date": "2026-12-16",
+          "cvss_score": 10.0,
+          "cvss_version": "3.1",
+          "epss_score": 0.09849,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-16",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+            "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 2,
+          "epss_percentile": 0.95778,
+          "ransomware_use": null,
+          "impact_score": 9.53,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 4% of CVEs",
+            "Critical severity (CVSS 10.0)",
+            "Exploitable without authentication",
+            "Enables remote code execution",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-142383",
+          "category": "recent",
+          "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+          "summary": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Fortinet FortiWeb",
+          "published_date": "2026-12-09",
+          "cvss_score": 9.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.58129,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-16",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+            "https://www.cve.org/CVERecord?id=CVE-2026-142383",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 3,
+          "epss_percentile": 0.9913,
+          "ransomware_use": null,
+          "impact_score": 8.27,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.8)",
+            "Exploitable without authentication",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2020-1472",
+          "title": "Zerologon",
+          "affected_product": "Microsoft Windows Netlogon",
+          "summary": "An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller, using the Netlogon Remote Protocol (MS-NRPC). An attacker who successfully exploited the vulnerability could run a specially crafted application on a device on the network.\nTo exploit the vulnerability, an unauthenticated attacker would be required to use MS-NRPC to connect to a domain controller to obtain domain administrator access.\nMicrosoft is addressing the vulnerability in a phased two-part rollout. These updates address the vulnerability by modifying how Netlogon handles the usage of Netlogon secure channels.\nFor guidelines on how to manage the changes required for this vulnerability and more information on the phased rollout, see  How to manage the changes in Netlogon secure channel connections associated with CVE-2020-1472 (updated September 28, 2020).\nWhen the second phase of Windows updates become available in Q1 2021, customers will be notified via a revision to this security vulnerability. If you wish to be notified when these updates are released, we recommend that you register for the security notifications mailer to be alerted of content changes to this advisory. See Microsoft Technical Security Notifications.",
+          "lesson": "Install the Netlogon updates and enforce secure RPC for all domain-joined devices.",
+          "category": "historical",
+          "published_date": "2020-08-17",
+          "cvss_score": 5.5,
+          "cvss_version": "3.1",
+          "epss_score": 0.99389,
+          "in_cisa_kev": true,
+          "kev_date_added": "2021-11-03",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2020-1472",
+            "https://www.cve.org/CVERecord?id=CVE-2020-1472"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": true,
+          "references_count": 35,
+          "epss_percentile": 0.99941,
+          "impact_score": 10.5,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "Known exploited (CISA KEV)",
+            "Used in known ransomware campaigns",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Exploitable without authentication",
+            "Widely referenced (35 references)",
             "Widely deployed product"
           ]
         }
