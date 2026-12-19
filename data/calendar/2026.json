@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-18T15:31:47Z",
+  "generated_at": "2026-12-19T14:49:48Z",
   "days": [
     {
       "day": 1,
@@ -1813,6 +1813,105 @@
             "Exploitable without authentication",
             "Widely referenced (35 references)",
             "Widely deployed product"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146888",
+          "category": "recent",
+          "title": "Mitel MiCollab OS Command Injection Vulnerability",
+          "summary": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Mitel MiCollab",
+          "published_date": "2026-12-18",
+          "cvss_score": 9.0,
+          "cvss_version": "3.1",
+          "epss_score": 0.03068,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-18",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146888",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 2,
+          "epss_percentile": 0.88329,
+          "ransomware_use": null,
+          "impact_score": 8.23,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "Critical severity (CVSS 9.0)",
+            "Exploitable without authentication",
+            "Enables remote code execution"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-151754",
+          "category": "recent",
+          "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+          "summary": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Barracuda Networks Email Security Gateway (ESG)",
+          "published_date": "2026-12-16",
+          "cvss_score": 9.2,
+          "cvss_version": "4.0",
+          "epss_score": 0.02784,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-17",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+            "https://www.cve.org/CVERecord?id=CVE-2026-151754",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 3,
+          "epss_percentile": 0.87144,
+          "ransomware_use": null,
+          "impact_score": 6.79,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "Critical severity (CVSS 9.2)",
+            "Exploitable without authentication"
+          ]
+        },
+        {
+          "cve_id": "CVE-2021-4034",
+          "title": "PwnKit",
+          "affected_product": "Polkit pkexec",
+          "summary": "A local privilege escalation vulnerability was found on polkit's pkexec utility. The pkexec application is a setuid tool designed to allow unprivileged users to run commands as privileged users according predefined policies. The current version of pkexec doesn't handle the calling parameters count correctly and ends trying to execute environment variables as commands. An attacker can leverage this by crafting environment variables in such a way it'll induce pkexec to execute arbitrary code. When successfully executed the attack can cause a local privilege escalation given unprivileged users administrative rights on the target machine.",
+          "lesson": "Update polkit, and remove unneeded setuid binaries to reduce local privilege-escalation paths.",
+          "category": "historical",
+          "published_date": "2022-01-28",
+          "cvss_score": 7.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.94921,
+          "in_cisa_kev": true,
+          "kev_date_added": "2022-06-27",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2021-4034",
+            "https://www.cve.org/CVERecord?id=CVE-2021-4034"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": true,
+          "references_count": 24,
+          "epss_percentile": 0.99861,
+          "impact_score": 10.99,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "Known exploited (CISA KEV)",
+            "Used in known ransomware campaigns",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "High severity (CVSS 7.8)",
+            "Enables remote code execution",
+            "Widely referenced (24 references)"
           ]
         }
       ]
