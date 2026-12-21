@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-20T14:59:29Z",
+  "generated_at": "2026-12-21T18:28:32Z",
   "days": [
     {
       "day": 1,
@@ -2010,6 +2010,105 @@
             "High severity (CVSS 7.8)",
             "Widely referenced (21 references)",
             "Widely deployed product"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "cves": [
+        {
+          "cve_id": "CVE-2022-26771",
+          "category": "recent",
+          "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+          "summary": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Apple Multiple Products",
+          "published_date": "2022-05-26",
+          "cvss_score": 7.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.028,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-16",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+            "https://www.cve.org/CVERecord?id=CVE-2022-26771",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 8,
+          "epss_percentile": 0.87232,
+          "ransomware_use": null,
+          "impact_score": 7.79,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "High severity (CVSS 7.8)",
+            "Enables remote code execution",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155111",
+          "category": "recent",
+          "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+          "summary": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Mitel MiCollab",
+          "published_date": "2026-12-18",
+          "cvss_score": 8.1,
+          "cvss_version": "3.1",
+          "epss_score": 0.01771,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-18",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155111",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 2,
+          "epss_percentile": 0.79372,
+          "ransomware_use": null,
+          "impact_score": 6.87,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "High severity (CVSS 8.1)",
+            "Exploitable without authentication",
+            "Enables remote code execution"
+          ]
+        },
+        {
+          "cve_id": "CVE-2022-22965",
+          "title": "Spring4Shell",
+          "affected_product": "Spring Framework",
+          "summary": "A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution (RCE) via data binding. The specific exploit requires the application to run on Tomcat as a WAR deployment. If the application is deployed as a Spring Boot executable jar, i.e. the default, it is not vulnerable to the exploit. However, the nature of the vulnerability is more general, and there may be other ways to exploit it.",
+          "lesson": "Upgrade to a fixed Spring release and confirm which of your applications actually bundle the framework.",
+          "category": "historical",
+          "published_date": "2022-04-01",
+          "cvss_score": 9.8,
+          "cvss_version": "3.1",
+          "epss_score": 0.99638,
+          "in_cisa_kev": true,
+          "kev_date_added": "2022-04-04",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2022-22965",
+            "https://www.cve.org/CVERecord?id=CVE-2022-22965"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": null,
+          "references_count": 18,
+          "epss_percentile": 0.99949,
+          "impact_score": 9.3,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.8)",
+            "Enables remote code execution",
+            "Widely referenced (18 references)"
           ]
         }
       ]
