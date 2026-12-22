@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-21T18:28:32Z",
+  "generated_at": "2026-12-22T16:24:00Z",
   "days": [
     {
       "day": 1,
@@ -2109,6 +2109,105 @@
             "Critical severity (CVSS 9.8)",
             "Enables remote code execution",
             "Widely referenced (18 references)"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-58072",
+          "category": "recent",
+          "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+          "summary": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Veeam Service Provider Console",
+          "published_date": "2026-08-04",
+          "cvss_score": 9.0,
+          "cvss_version": "4.0",
+          "epss_score": 0.01444,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-16",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+            "https://www.cve.org/CVERecord?id=CVE-2026-58072",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 3,
+          "epss_percentile": 0.74745,
+          "ransomware_use": null,
+          "impact_score": 7.79,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "Critical severity (CVSS 9.0)",
+            "Enables remote code execution",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-120017",
+          "category": "recent",
+          "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+          "summary": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "SAP NetWeaver AS ABAP and ABAP Platform",
+          "published_date": "2026-11-10",
+          "cvss_score": 10.0,
+          "cvss_version": "3.1",
+          "epss_score": 0.01303,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-16",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+            "https://www.cve.org/CVERecord?id=CVE-2026-120017",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 4,
+          "epss_percentile": 0.72106,
+          "ransomware_use": null,
+          "impact_score": 7.78,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "Critical severity (CVSS 10.0)",
+            "Bypasses authentication",
+            "Widely deployed product"
+          ]
+        },
+        {
+          "cve_id": "CVE-2023-4966",
+          "title": "Citrix Bleed",
+          "affected_product": "Citrix NetScaler ADC and Gateway",
+          "summary": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA  virtual server.",
+          "lesson": "Patch, then terminate existing sessions, because stolen session tokens can remain valid after an update.",
+          "category": "historical",
+          "published_date": "2023-10-10",
+          "cvss_score": 9.4,
+          "cvss_version": "3.1",
+          "epss_score": 0.99999,
+          "in_cisa_kev": true,
+          "kev_date_added": "2023-10-18",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-4966",
+            "https://www.cve.org/CVERecord?id=CVE-2023-4966"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": true,
+          "references_count": 5,
+          "epss_percentile": 0.99997,
+          "impact_score": 10.0,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "Known exploited (CISA KEV)",
+            "Used in known ransomware campaigns",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.4)",
+            "Widely deployed product"
           ]
         }
       ]
