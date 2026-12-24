@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-23T16:11:13Z",
+  "generated_at": "2026-12-24T16:01:43Z",
   "days": [
     {
       "day": 1,
@@ -2306,6 +2306,104 @@
             "EPSS exploitation likelihood in the top 1% of CVEs",
             "High severity (CVSS 7.5)",
             "Widely referenced (292 references)"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "cves": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "category": "recent",
+          "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+          "summary": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Six Apart Movable Type",
+          "published_date": "2026-12-01",
+          "cvss_score": 9.3,
+          "cvss_version": "4.0",
+          "epss_score": 0.74634,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-23",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 7,
+          "epss_percentile": 0.99518,
+          "ransomware_use": null,
+          "impact_score": 9.18,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "Critical severity (CVSS 9.3)",
+            "Exploitable without authentication",
+            "Enables remote code execution"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-156441",
+          "category": "recent",
+          "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+          "summary": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+          "lesson": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "affected_product": "Quantum CatDV",
+          "published_date": "2026-12-21",
+          "cvss_score": 9.1,
+          "cvss_version": "3.1",
+          "epss_score": 0.01404,
+          "in_cisa_kev": true,
+          "kev_date_added": "2026-12-23",
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "editorial_reviewed": false,
+          "retrospectively_curated": false,
+          "references_count": 3,
+          "epss_percentile": 0.74183,
+          "ransomware_use": null,
+          "impact_score": 5.27,
+          "impact_reasons": [
+            "Known exploited (CISA KEV)",
+            "Critical severity (CVSS 9.1)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2024-6387",
+          "title": "regreSSHion",
+          "affected_product": "OpenSSH server",
+          "summary": "A security regression (CVE-2006-5051) was discovered in OpenSSH's server (sshd). There is a race condition which can lead sshd to handle some signals in an unsafe manner. An unauthenticated, remote attacker may be able to trigger it by failing to authenticate within a set time period.",
+          "lesson": "Upgrade OpenSSH and limit SSH exposure to trusted networks.",
+          "category": "historical",
+          "published_date": "2024-07-01",
+          "cvss_score": 8.1,
+          "cvss_version": "3.1",
+          "epss_score": 0.99506,
+          "in_cisa_kev": false,
+          "kev_date_added": null,
+          "sources": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-6387",
+            "https://www.cve.org/CVERecord?id=CVE-2024-6387"
+          ],
+          "editorial_reviewed": true,
+          "retrospectively_curated": false,
+          "ransomware_use": null,
+          "references_count": 93,
+          "epss_percentile": 0.99945,
+          "impact_score": 9.0,
+          "impact_reasons": [
+            "Landmark vulnerability from the archives",
+            "EPSS exploitation likelihood in the top 1% of CVEs",
+            "High severity (CVSS 8.1)",
+            "Exploitable without authentication",
+            "Widely referenced (93 references)",
+            "Widely deployed product"
           ]
         }
       ]
